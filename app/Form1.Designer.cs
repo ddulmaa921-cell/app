@@ -289,6 +289,7 @@
             Controls.Add(button6);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             ResumeLayout(false);
         }
 
