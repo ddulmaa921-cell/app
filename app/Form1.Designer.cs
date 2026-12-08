@@ -239,6 +239,7 @@
             button38.TabIndex = 38;
             button38.Text = "0";
             button38.UseVisualStyleBackColor = false;
+            button38.Click += button38_Click;
             // 
             // button40
             // 
@@ -289,7 +290,6 @@
             Controls.Add(button6);
             Name = "Form1";
             Text = "Form1";
-            Load += Form1_Load;
             ResumeLayout(false);
         }
 
